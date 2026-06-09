@@ -1,0 +1,15 @@
+{
+  "name": "active-ai-advisors",
+  "owner": {
+    "name": "Active AI Advisors",
+    "email": "paul@activeaiadvisors.com"
+  },
+  "plugins": [
+    {
+      "name": "grounded-ai-dev",
+      "source": "./plugins/grounded-ai-dev",
+      "description": "Spec-driven software development framework — runs every build through the six Grounded AI phases with security, UI, and AI-guardrail reviews and five quality gates.",
+      "version": "0.1.0"
+    }
+  ]
+}
