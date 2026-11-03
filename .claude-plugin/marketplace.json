@@ -13,7 +13,7 @@
     },
     {
       "name": "active-ai-agency",
-      "source": { "source": "github", "repo": "pmj7671/active-ai-agency" },
+      "source": { "source": "url", "url": "https://github.com/pmj7671/active-ai-agency.git" },
       "description": "The Active AI Ad Agency as a pipeline of skills — source a Big Idea (The Big Idea), then plan the campaign to activate it (The Plan). Grounded in the AAA Architecture of the Big Idea method.",
       "version": "0.1.0"
     }
